@@ -1,2 +1,5 @@
 /cache/
 *.log
+/config.local.php
+*.tmp
+/generated/
